@@ -4,9 +4,9 @@ This is your resource for all informations about the Dragon2D engine and, what i
 
 You might want to look at one of the following:
 
-* Getting Started 
-* Programming
-* Mapping
-* Scripting
-* File Specs
-* Misc
+* [[Getting Started|Getting Started]]
+* [[Programming|Programming]]
+* [[Mapping|Mapping]]
+* [[Scripting|Scripting]]
+* [[File Specs|File Specifications]]
+* [[Misc|Misc]]
