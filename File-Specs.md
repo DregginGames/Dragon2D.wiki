@@ -17,5 +17,5 @@ Example:
 * [[Scripts|Scripting]]
 * Fonts: Dragon2D uses TTF fonts
 * [[Shaders:Programming: Shaders]]
-* [[Maps|Mapping]]
+* [[Maps|File Specs: Mapping]]
 * [[Textfiles|File Specs: Textfiles]]
