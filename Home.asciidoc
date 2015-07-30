@@ -1,12 +1,8 @@
 # Welcome to the Dragon2D Wiki!
 
-This is your resource for all informations about the Dragon2D engine and, what is really importand: How to develop somthing with it. 
+Here i will post all relevant information about the Dragon2D project. 
 
-You might want to look at one of the following:
+This Wiki will evolve with the engine, so if you are looking at this and you dont have to scroll down to see the first commits of version 0.3 you probably should wait for some time unless you want to participate in the early development of this engine.
 
-* Getting Started 
-* Programming
-* Mapping
-* Scripting
-* File Specs
-* Misc
+Pages that might be interesting for you: 
+ * Concepts
