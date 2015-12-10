@@ -5,4 +5,5 @@ Here i will post all relevant information about the Dragon2D project.
 This Wiki will evolve with the engine, so if you are looking at this and you dont have to scroll down to see the first commits of version 0.3 you probably should wait for some time unless you want to participate in the early development of this engine.
 
 Pages that might be interesting for you: 
- * Concepts
+
+ * http://dev.mkalte.me/Dragon2D/docs/[API Documentation, hopefully updated automatically sometime in the future]
