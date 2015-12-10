@@ -29,6 +29,8 @@ Also I highly reccomend to use Visual Studio with the VisualD extension, since w
  * You need to run dub's generate command to generate the Visual Studio solutions. How you can do that is coverd below. It was not automated yet. 
  * The different build configurations dont end up properly in the VisualD solution. If you want to edit an editor, you need to generate the solutions for the editor. If you want to edit the game itself, you have to generate the solution for the game, overwriting the one you created for the editor. Doing that on-the-fly with VS open will prompt you that the Solution has been changed. Click on "Reload all". Beside that, most things are fine. 
 
+To generate a solution with dub, open up a console and type `dub generate visuald -c <configuration>`. See below for the configuration-option you will need. 
+
 ## A look inside 
 Ok, now you have built the engine and run the demogame? Good. But there is more. 
 In the root directory you can find several scripts, both for Eindows (.bat files) and for Linux systems (.sh files). Lets take a look at them. 
