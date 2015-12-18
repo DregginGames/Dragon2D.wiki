@@ -10,7 +10,7 @@ The Header of the UI Definition files dosn't do much. It stores the name of the 
         "elements": [....see element object...],
     }
 
-### elements section
+### Elements section
 A User Interface consists of many nested UI Elements. A single element can look like that:
 
     {
