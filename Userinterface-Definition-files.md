@@ -1,17 +1,17 @@
-UI in Dragon2D is fully dynamic, meaning that interactions with elements will raise events and that UIs are not hardcoded but stored in handy files (.json at this point). 
+UIs in Dragon2D are fully dynamic, meaning that interactions with elements will raise events and that UIs are not hardcoded but stored in handy files (.json at this point). 
 
 So what comes in this file? 
 
 ### Header
-The Header of the UI Definition files dosn't do much. It stores the name of the ui (might be used later) and the wrapper for the UI objects. 
+The Header of the UI Definition files dosn't do much. It stores the name of the UI (might be used later) and the wrapper for the UI objects. 
 
     {
         "name": "Main Menu",
         "elements": [....see element object...],
     }
 
-### Elements section
-A User Interface consists of many nested UI Elements. A single element can look like that:
+### Element objects
+A Userinterface consists of many nested UIElements. A single element can look like that:
 
     {
         "className": "d2d.game.ui.box",
